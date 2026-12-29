@@ -1,16 +1,16 @@
 {
   "version": "v1.13-prototype",
-  "notes": "Prototype online-update test",
+  "notes": "Prototype online-update (dex + native libs).",
   "dex": {
-    "url": "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/mlbb_mod/payload/v1.13-prototype/classes3.dex",
-    "sha256": "PUT_DEX_SHA256_HERE"
+    "url": "https://raw.githubusercontent.com/jhondecastro111/mlbb-mod-online/main/payload/v1.13-prototype/classes3.dex",
+    "sha256": ""
   },
   "libmymod": {
-    "url": "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/mlbb_mod/payload/v1.13-prototype/libmymod.so",
-    "sha256": "PUT_LIBMYMOD_SHA256_HERE"
+    "url": "https://raw.githubusercontent.com/jhondecastro111/mlbb-mod-online/main/payload/v1.13-prototype/libmymod.so",
+    "sha256": ""
   },
   "libmymod_hook": {
-    "url": "https://raw.githubusercontent.com/YOUR_USER/YOUR_REPO/main/mlbb_mod/payload/v1.13-prototype/libmymod_hook.so",
-    "sha256": "PUT_LIBMYMOD_HOOK_SHA256_HERE"
+    "url": "https://raw.githubusercontent.com/jhondecastro111/mlbb-mod-online/main/payload/v1.13-prototype/libmymod_hook.so",
+    "sha256": ""
   }
 }
