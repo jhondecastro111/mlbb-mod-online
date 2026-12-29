@@ -1,9 +1,9 @@
 {
   "version": "v1.13-prototype",
-  "notes": "Prototype UI + update prompt (virtual+in-game). Dex+so update supported.",
+  "notes": "Fix UI sizing (usable Prototype layout).",
   "dex": {
     "url": "https://raw.githubusercontent.com/jhondecastro111/mlbb-mod-online/main/payload/v1.13-prototype/classes3.dex",
-    "sha256": "b276b28e192d20d17d3407b87ff78536db5f6ef524e55070ad944db890f44e71"
+    "sha256": "27417edbe0d55df6e931db8e96fa5c6ea2ea5312abefb063b936b984bd31667d"
   },
   "libmymod": {
     "url": "https://raw.githubusercontent.com/jhondecastro111/mlbb-mod-online/main/payload/v1.13-prototype/libmymod.so",
