@@ -1,9 +1,9 @@
 {
   "version": "v1.13-prototype",
-  "notes": "Prototype online-update (dex + native libs). Adds in-app update/check/revert.",
+  "notes": "Prototype UI + online update prompt (virtual + in-game). Dex+so update supported.",
   "dex": {
     "url": "https://raw.githubusercontent.com/jhondecastro111/mlbb-mod-online/main/payload/v1.13-prototype/classes3.dex",
-    "sha256": "97a83286fd93542891648a94b7d604fd3503f5f03c76f92e9ad99bdf39f2dc50"
+    "sha256": "39abd44712978e2425bb49f0ff566c6352fea324d1482d3d9ecf729c5c25eb02"
   },
   "libmymod": {
     "url": "https://raw.githubusercontent.com/jhondecastro111/mlbb-mod-online/main/payload/v1.13-prototype/libmymod.so",
