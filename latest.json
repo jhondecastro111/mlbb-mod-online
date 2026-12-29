@@ -1,16 +1,16 @@
 {
   "version": "v1.13-prototype",
-  "notes": "Prototype online-update (dex + native libs).",
+  "notes": "Prototype online-update (dex + native libs). Adds in-app update/check/revert.",
   "dex": {
     "url": "https://raw.githubusercontent.com/jhondecastro111/mlbb-mod-online/main/payload/v1.13-prototype/classes3.dex",
-    "sha256": ""
+    "sha256": "97a83286fd93542891648a94b7d604fd3503f5f03c76f92e9ad99bdf39f2dc50"
   },
   "libmymod": {
     "url": "https://raw.githubusercontent.com/jhondecastro111/mlbb-mod-online/main/payload/v1.13-prototype/libmymod.so",
-    "sha256": ""
+    "sha256": "796058b1f33d2693fd2874aaf0601eadf3ce12a45f974e6989debb330b730936"
   },
   "libmymod_hook": {
     "url": "https://raw.githubusercontent.com/jhondecastro111/mlbb-mod-online/main/payload/v1.13-prototype/libmymod_hook.so",
-    "sha256": ""
+    "sha256": "742c7b17451580d4c15ba5ef93248810488acb4095d909b339de6dcb58f56f11"
   }
 }
